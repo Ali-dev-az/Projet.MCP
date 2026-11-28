@@ -1,0 +1,32 @@
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Environnements virtuels Python / uv
+.venv/
+venv/
+env/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Base vectorielle ChromaDB et fichiers générés localement
+chroma_db/
+images_extraites/
+*.sqlite3
+*.db
+
+# Système / Éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
